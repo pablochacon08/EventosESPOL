@@ -4,5 +4,29 @@
         "evento_id": 1,
         "correo": "daayala@espol.edu.ec",
         "fecha_inscripcion": "2026-12-07 01:03:17"
+    },
+    {
+        "id": 2,
+        "evento_id": 2,
+        "correo": "daayala@espol.edu.ec",
+        "fecha_inscripcion": "2026-12-07 01:16:22"
+    },
+    {
+        "id": 3,
+        "evento_id": 1,
+        "correo": "pchacon@espol.edu.ec",
+        "fecha_inscripcion": "2026-12-07 01:16:29"
+    },
+    {
+        "id": 4,
+        "evento_id": 2,
+        "correo": "jvera@espol.edu.ec",
+        "fecha_inscripcion": "2026-12-07 01:16:37"
+    },
+    {
+        "id": 5,
+        "evento_id": 2,
+        "correo": "mlopez@espol.edu.ec",
+        "fecha_inscripcion": "2026-12-07 01:16:45"
     }
 ]
