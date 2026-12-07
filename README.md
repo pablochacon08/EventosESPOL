@@ -109,7 +109,30 @@ Si todo es correcto, guarda la inscripción en `inscripciones.json`, resta 1 a `
 
 ### Calificaciones (`/api/calificaciones.php`)
 
-Pendiente (Jack Vera).
+| Método | Ruta | Descripción |
+|---|---|---|
+| POST | `/api/calificaciones.php` | Registra la calificación de un estudiante a un evento en el que está inscrito |
+| GET | `/api/calificaciones.php?evento_id=2` | Devuelve el promedio, el total de calificaciones y los comentarios de un evento |
+
+Ejemplo de body para calificar:
+
+```json
+{
+  "evento_id": 2,
+  "correo": "jvera@espol.edu.ec",
+  "puntuacion": 5,
+  "comentario": "Muy buena charla, el expositor explicó todo de forma clara"
+}
+```
+
+Validaciones del POST (responde `400` con el motivo si alguna falla):
+
+- `evento_id`, `correo` y `puntuacion` son obligatorios (el comentario es opcional).
+- La puntuación debe ser un número entero del 1 al 5.
+- El estudiante debe estar inscrito en el evento (se revisa `inscripciones.json`).
+- El estudiante no puede calificar dos veces el mismo evento.
+
+Si todo es correcto, guarda la calificación en `calificaciones.json` y responde `201`. El GET devuelve el nombre del evento, el promedio (con dos decimales), el total de calificaciones y la lista de comentarios.
 
 ## Avances
 
@@ -119,5 +142,5 @@ Pendiente (Jack Vera).
 | 1 | Ver eventos con filtro por categoría | Pablo Chacón | hecho |
 | 1 | Inscribirse a un evento | Danna Ayala | hecho |
 | 1 | Ver mis inscripciones | Danna Ayala | hecho |
-| 1 | Calificar un evento | Jack Vera | pendiente |
-| 1 | Ver calificaciones de un evento | Jack Vera | pendiente |
+| 1 | Calificar un evento | Jack Vera | hecho |
+| 1 | Ver calificaciones de un evento | Jack Vera | hecho |
