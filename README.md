@@ -115,9 +115,9 @@ Pendiente (Jack Vera).
 
 | Avance | Implementación | Responsable | Estado |
 |---|---|---|---|
-| 1 | Crear un evento | Pablo Chacón | Completado |
-| 1 | Ver eventos con filtro por categoría | Pablo Chacón | Completado |
-| 1 | Inscribirse a un evento | Danna Ayala | Completado |
-| 1 | Ver mis inscripciones | Danna Ayala | Completado |
+| 1 | Crear un evento | Pablo Chacón | hecho |
+| 1 | Ver eventos con filtro por categoría | Pablo Chacón | hecho |
+| 1 | Inscribirse a un evento | Danna Ayala | hecho |
+| 1 | Ver mis inscripciones | Danna Ayala | hecho |
 | 1 | Calificar un evento | Jack Vera | pendiente |
 | 1 | Ver calificaciones de un evento | Jack Vera | pendiente |
