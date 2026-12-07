@@ -45,7 +45,15 @@ cd backend
 php -S localhost:8000
 ```
 
-La API queda disponible en `http://localhost:8000/api/`.
+En Windows (PowerShell):
+
+```powershell
+winget install PHP.PHP.8.3
+cd backend
+php -S 127.0.0.1:8000
+```
+
+La API queda disponible en `http://localhost:8000/api/`. Si Postman muestra `ECONNREFUSED`, use `http://127.0.0.1:8000/api/` en su lugar.
 
 ## Endpoints
 
@@ -75,7 +83,29 @@ Categorías válidas: `Charla`, `Taller`, `Feria`, `Competencia`, `Club`.
 
 ### Inscripciones (`/api/inscripciones.php`)
 
-Pendiente (Danna Ayala).
+| Método | Ruta | Descripción |
+|---|---|---|
+| POST | `/api/inscripciones.php` | Inscribe a un estudiante en un evento y resta un cupo disponible |
+| GET | `/api/inscripciones.php?correo=usuario@espol.edu.ec` | Lista los eventos en los que está inscrito el estudiante |
+
+Ejemplo de body para inscribirse:
+
+```json
+{
+  "evento_id": 1,
+  "correo": "daayala@espol.edu.ec"
+}
+```
+
+Validaciones del POST (responde `400` con el motivo si alguna falla):
+
+- `evento_id` y `correo` son obligatorios.
+- El correo debe ser institucional (`@espol.edu.ec`).
+- El evento debe existir en `eventos.json`.
+- El estudiante no puede inscribirse dos veces en el mismo evento.
+- El evento debe tener cupos disponibles.
+
+Si todo es correcto, guarda la inscripción en `inscripciones.json`, resta 1 a `cupos_disponibles` del evento y responde `201`. El GET devuelve el nombre, fecha, hora y lugar de cada evento inscrito, ordenados por fecha.
 
 ### Calificaciones (`/api/calificaciones.php`)
 
@@ -87,7 +117,7 @@ Pendiente (Jack Vera).
 |---|---|---|---|
 | 1 | Crear un evento | Pablo Chacón | Completado |
 | 1 | Ver eventos con filtro por categoría | Pablo Chacón | Completado |
-| 1 | Inscribirse a un evento | Danna Ayala | pendiente |
-| 1 | Ver mis inscripciones | Danna Ayala | pendiente |
+| 1 | Inscribirse a un evento | Danna Ayala | Completado |
+| 1 | Ver mis inscripciones | Danna Ayala | Completado |
 | 1 | Calificar un evento | Jack Vera | pendiente |
 | 1 | Ver calificaciones de un evento | Jack Vera | pendiente |
