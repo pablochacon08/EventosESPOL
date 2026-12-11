@@ -22,5 +22,17 @@
         "cupos": 50,
         "cupos_disponibles": 47,
         "creado_en": "2026-12-06 23:39:20"
+    },
+    {
+        "id": 3,
+        "nombre": "Hackathon ESPOL 2026",
+        "descripcion": "Competencia de programación en equipos de 3 personas",
+        "fecha": "2026-12-20",
+        "hora": "08:00",
+        "lugar": "Edificio 15A FIEC",
+        "categoria": "Competencia",
+        "cupos": 1,
+        "cupos_disponibles": 0,
+        "creado_en": "2026-12-10 21:28:24"
     }
 ]
