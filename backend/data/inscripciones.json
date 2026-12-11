@@ -34,5 +34,11 @@
         "evento_id": 3,
         "correo": "pachacon@espol.edu.ec",
         "fecha_inscripcion": "2026-12-10 21:30:23"
+    },
+    {
+        "id": 7,
+        "evento_id": 1,
+        "correo": "danaayal@espol.edu.ec",
+        "fecha_inscripcion": "2026-12-10 23:32:44"
     }
 ]

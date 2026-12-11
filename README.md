@@ -75,8 +75,8 @@ Si Postman muestra `ECONNREFUSED`, use `127.0.0.1` en lugar de `localhost`.
 |---|---|---|---|
 | Catálogo de eventos | `index.html` | Pablo Chacón | Tarjetas con los eventos próximos, filtro por categoría y etiqueta "Sin cupos" |
 | Crear evento | `crear-evento.html` | Pablo Chacón | Formulario con los 7 campos, validaciones y mensaje de éxito |
-| Detalle e inscripción | `detalle-evento.html` | Danna Ayala | Pendiente |
-| Mis inscripciones | `mis-inscripciones.html` | Danna Ayala | Pendiente |
+| Detalle e inscripción | `detalle-evento.html` | Danna Ayala | Lee el id de la URL y muestra los datos y cupos del evento; formulario para inscribirse con el correo institucional, mensajes de éxito y error, botón bloqueado si no hay cupos y botón "Ver y calificar" |
+| Mis inscripciones | `mis-inscripciones.html` | Danna Ayala | Consulta por correo institucional y muestra en una tabla los eventos inscritos (evento, fecha, hora y lugar) con enlace al detalle |
 | Calificar y ver calificaciones | `calificar.html` | Jack Vera | Pendiente |
 
 ## Endpoints
@@ -172,6 +172,6 @@ Si todo es correcto, guarda la calificación en `calificaciones.json` y responde
 | 1 | Ver calificaciones de un evento | Jack Vera | hecho |
 | 2 | Catálogo de eventos con filtro por categoría | Pablo Chacón | hecho |
 | 2 | Formulario para crear un evento | Pablo Chacón | hecho |
-| 2 | Detalle del evento e inscripción | Danna Ayala | pendiente |
-| 2 | Mis inscripciones | Danna Ayala | pendiente |
+| 2 | Detalle del evento e inscripción | Danna Ayala | hecho |
+| 2 | Mis inscripciones | Danna Ayala | hecho |
 | 2 | Calificar un evento y ver calificaciones | Jack Vera | pendiente |
