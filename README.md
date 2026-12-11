@@ -15,7 +15,7 @@ Proyecto del segundo parcial de **Lenguajes de Programación** (ESPOL, 2026 II).
 ## Tecnologías
 
 - **Backend:** PHP nativo (API REST que responde en JSON)
-- **Frontend:** HTML, CSS, JavaScript y Bootstrap (siguiente avance)
+- **Frontend:** HTML, CSS, JavaScript y Bootstrap 5, conectado al backend con `fetch`
 - **Datos:** archivos JSON en `backend/data/`
 
 ## Estructura
@@ -32,6 +32,17 @@ EventosESPOL/
 │       ├── inscripciones.json
 │       └── calificaciones.json
 ├── frontend/
+│   ├── index.html               # Pablo Chacón (catálogo de eventos)
+│   ├── crear-evento.html        # Pablo Chacón
+│   ├── detalle-evento.html      # Danna Ayala
+│   ├── mis-inscripciones.html   # Danna Ayala
+│   ├── calificar.html           # Jack Vera
+│   ├── css/
+│   │   └── estilos.css          # estilos compartidos
+│   └── js/
+│       ├── eventos.js           # Pablo Chacón
+│       ├── inscripciones.js     # Danna Ayala
+│       └── calificaciones.js    # Jack Vera
 └── README.md
 ```
 
@@ -39,9 +50,10 @@ EventosESPOL/
 
 Requisitos: PHP 8 con la extensión `mbstring`.
 
+El servidor se levanta desde la carpeta principal del proyecto, así el frontend y la API corren juntos:
+
 ```bash
 sudo apt install php8.3-cli php8.3-mbstring
-cd backend
 php -S localhost:8000
 ```
 
@@ -49,13 +61,27 @@ En Windows (PowerShell):
 
 ```powershell
 winget install PHP.PHP.8.3
-cd backend
 php -S 127.0.0.1:8000
 ```
 
-La API queda disponible en `http://localhost:8000/api/`. Si Postman muestra `ECONNREFUSED`, use `http://127.0.0.1:8000/api/` en su lugar.
+- **Frontend:** `http://localhost:8000/frontend/index.html`
+- **API:** `http://localhost:8000/backend/api/`
+
+Si Postman muestra `ECONNREFUSED`, use `127.0.0.1` en lugar de `localhost`.
+
+## Frontend
+
+| Pantalla | Archivo | Responsable | Descripción |
+|---|---|---|---|
+| Catálogo de eventos | `index.html` | Pablo Chacón | Tarjetas con los eventos próximos, filtro por categoría y etiqueta "Sin cupos" |
+| Crear evento | `crear-evento.html` | Pablo Chacón | Formulario con los 7 campos, validaciones y mensaje de éxito |
+| Detalle e inscripción | `detalle-evento.html` | Danna Ayala | Pendiente |
+| Mis inscripciones | `mis-inscripciones.html` | Danna Ayala | Pendiente |
+| Calificar y ver calificaciones | `calificar.html` | Jack Vera | Pendiente |
 
 ## Endpoints
+
+Las rutas son relativas a `http://localhost:8000/backend`.
 
 ### Eventos (`/api/eventos.php`)
 
@@ -144,3 +170,8 @@ Si todo es correcto, guarda la calificación en `calificaciones.json` y responde
 | 1 | Ver mis inscripciones | Danna Ayala | hecho |
 | 1 | Calificar un evento | Jack Vera | hecho |
 | 1 | Ver calificaciones de un evento | Jack Vera | hecho |
+| 2 | Catálogo de eventos con filtro por categoría | Pablo Chacón | hecho |
+| 2 | Formulario para crear un evento | Pablo Chacón | hecho |
+| 2 | Detalle del evento e inscripción | Danna Ayala | pendiente |
+| 2 | Mis inscripciones | Danna Ayala | pendiente |
+| 2 | Calificar un evento y ver calificaciones | Jack Vera | pendiente |
