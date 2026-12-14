@@ -77,7 +77,7 @@ Si Postman muestra `ECONNREFUSED`, use `127.0.0.1` en lugar de `localhost`.
 | Crear evento | `crear-evento.html` | Pablo Chacón | Formulario con los 7 campos, validaciones y mensaje de éxito |
 | Detalle e inscripción | `detalle-evento.html` | Danna Ayala | Lee el id de la URL y muestra los datos y cupos del evento; formulario para inscribirse con el correo institucional, mensajes de éxito y error, botón bloqueado si no hay cupos y botón "Ver y calificar" |
 | Mis inscripciones | `mis-inscripciones.html` | Danna Ayala | Consulta por correo institucional y muestra en una tabla los eventos inscritos (evento, fecha, hora y lugar) con enlace al detalle |
-| Calificar y ver calificaciones | `calificar.html` | Jack Vera | Pendiente |
+| Calificar y ver calificaciones | `calificar.html` | Jack Vera | Lee el id de la URL y muestra el promedio con estrellas, el total de calificaciones y los comentarios del evento; formulario para calificar con el correo institucional, puntuación del 1 al 5 y comentario opcional, con mensajes de éxito y error y actualización del promedio al calificar |
 
 ## Endpoints
 
@@ -174,4 +174,4 @@ Si todo es correcto, guarda la calificación en `calificaciones.json` y responde
 | 2 | Formulario para crear un evento | Pablo Chacón | hecho |
 | 2 | Detalle del evento e inscripción | Danna Ayala | hecho |
 | 2 | Mis inscripciones | Danna Ayala | hecho |
-| 2 | Calificar un evento y ver calificaciones | Jack Vera | pendiente |
+| 2 | Calificar un evento y ver calificaciones | Jack Vera | hecho |

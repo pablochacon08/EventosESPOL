@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "id": 1,
+        "evento_id": 2,
+        "correo": "jvera@espol.edu.ec",
+        "puntuacion": 5,
+        "comentario": "Muy buena charla, el expositor explicó todo de forma clara",
+        "fecha_calificacion": "2026-12-07 17:00:33"
+    },
+    {
+        "id": 2,
+        "evento_id": 2,
+        "correo": "mlopez@espol.edu.ec",
+        "puntuacion": 4,
+        "comentario": "Interesante, pero faltó tiempo para preguntas",
+        "fecha_calificacion": "2026-12-07 17:01:39"
+    },
+    {
+        "id": 3,
+        "evento_id": 2,
+        "correo": "daayala@espol.edu.ec",
+        "puntuacion": 5,
+        "comentario": "Excelente charla, me sirvió mucho para entender cómo se usa la IA en la industria",
+        "fecha_calificacion": "2026-12-13 22:23:41"
+    }
+]
